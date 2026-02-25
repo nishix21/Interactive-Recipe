@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Chocolate Cake — Interactive Recipe Card</title>
+  <link rel="stylesheet" href="style.css" />
+  
+</head>
+<body>
+  <main class="card">
+    <header class="card-header">
+      <div class="title-area">
+        <h1 class="recipe-title">BROWINES</h1>
+        <p class="meta">Prep: <span id="prep-time">1 hours 25 minutes</span> mins • Serves: <span id="servings">8</span></p>
+      </div>
+      <div class="controls">
+        <button id="print-btn" class="btn small">Print</button>
+      </div>
+    </header>
+
+    <section class="image-section">
+      <!-- replace src with your image file e.g. img/chocolate-cake.jpg -->
+      <img src="https://i.postimg.cc/HLzmgScR/browinee.webp" alt="BROWINE" class="dish-image" />
+    </section>
+
+    <section class="info-grid">
+      <div class="block ingredients-block">
+        <div class="block-header">
+          <h2>Ingredients</h2>
+          <button id="toggle-ingredients" class="btn small">Show</button>
+        </div>
+        <ul id="ingredients-list" class="list collapsed">
+          <li class="ingredient">2 cups all-purpose flour</li>
+          <li class="ingredient">2 3/4 cups sugar</li>
+          <li class="ingredient">300g dark chocolate</li>
+           <li class="ingredient">250 g butter</li>
+          <li class="ingredient">3 egg</li>
+          <li class="ingredient">1 1/2 coca powder</li>
+          <li class="ingredient">2 eggs</li>
+          <li class="ingredient">1 cup milk</li>
+          <li class="ingredient">1/2 oil</li>
+          <li class="ingredient">2 tsp vanilla extract</li>
+          <li class="ingredient">1/2 choco chips</li>
+
+        </ul>
+      </div>
+
+      <div class="block steps-block">
+        <div class="block-header">
+          <h2>Steps</h2>
+          <div class="step-controls">
+            <button id="toggle-steps" class="btn small">Show</button>
+            <button id="start-btn" class="btn primary">Start Cooking</button>
+          </div>
+        </div>
+
+        <ol id="steps-list" class="list collapsed">
+          <li class="step">Preheat oven to 180°C (350°F). Grease a 9-inch pan.</li>
+          <li class="step">Mix dry ingredients (dark chocolate and butter,egg and sugar).</li>
+          <li class="step">Add ingredients (flour,milk, oil, vanilla) in a separate bowl.</li>
+          <li class="step">Combine wet and dry ingredients; stir until just combined.</li>
+          <li class="step">Pour batter into pan and bake for 30–35 minutes or until a toothpick comes out clean.</li>
+          <li class="step">Add choco chips and badam in browines</li>
+          <li class="step">Let cake cool 10 minutes, then remove from pan and cool completely on a rack.</li>
+          <li class="step">Frost or dust with powdered sugar and serve.</li>
+        </ol>
+
+        <div class="progress-and-nav">
+          <div class="progress-wrap" aria-hidden="true">
+            <div id="progress-bar" class="progress-bar"></div>
+          </div>
+
+          <div class="nav-buttons">
+            <button id="prev-btn" class="btn" disabled>Prev</button>
+            <button id="next-btn" class="btn" disabled>Next</button>
+          </div>
+
+          <div class="timer-area">
+            <label><input type="checkbox" id="enable-timer"> Auto timer</label>
+            <div id="timer-display" class="timer-display">1:00</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="card-footer">
+      <small>Interactive Recipe Card • Hover ingredients & steps for subtle animations</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
